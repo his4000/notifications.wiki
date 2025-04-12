@@ -1,1 +1,1 @@
-![Architecture](images/design-version-1.png)
+![Architecture-dark](images/design-version-1.png)
