@@ -1,1 +1,1 @@
-TBU
+* [Version 1](https://github.com/his4000/notifications/wiki/Design-Version-1)
